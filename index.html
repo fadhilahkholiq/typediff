@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#0f0f0f" />
+    <title>TypeDiff — JSON/YAML Diff &amp; Type Generator</title>
+    <meta
+      name="description"
+      content="100% client-side, privacy-first JSON, JSONC, and YAML 1.2 diff viewer that automatically infers TypeScript interfaces and Zod schemas directly in your browser."
+    />
+    <meta
+      name="keywords"
+      content="JSON diff, YAML diff, JSONC parser, TypeScript interface generator, Zod schema generator, semantic tree diff, developer tools"
+    />
+    <meta name="author" content="TypeDiff" />
+    <meta name="robots" content="index, follow" />
+    <meta name="application-name" content="TypeDiff" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="TypeDiff" />
+    <meta
+      name="apple-mobile-web-app-status-bar-style"
+      content="black-translucent"
+    />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="TypeDiff" />
+    <meta
+      property="og:title"
+      content="TypeDiff — JSON/YAML Diff &amp; Type Generator"
+    />
+    <meta
+      property="og:description"
+      content="Visually compare JSON, JSONC, and YAML payloads and generate diff-aware TypeScript interfaces and Zod schemas locally in your browser."
+    />
+    <meta property="og:image" content="/icons/icon.svg" />
+    <meta
+      property="og:image:alt"
+      content="TypeDiff split-pane JSON/YAML diff and type generator icon"
+    />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary" />
+    <meta
+      name="twitter:title"
+      content="TypeDiff — JSON/YAML Diff &amp; Type Generator"
+    />
+    <meta
+      name="twitter:description"
+      content="Keyboard-first, privacy-first JSON/YAML diff viewer and TypeScript/Zod schema generator."
+    />
+    <meta name="twitter:image" content="/icons/icon.svg" />
+
+    <link rel="icon" type="image/svg+xml" href="/icons/icon.svg" />
+    <link rel="apple-touch-icon" href="/icons/icon.svg" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "TypeDiff",
+        "alternateName": "TypeDiff — JSON/YAML Diff & Type Generator",
+        "description": "100% client-side, privacy-first JSON, JSONC, and YAML 1.2 semantic diff viewer that automatically infers TypeScript interfaces and Zod schemas directly in the browser.",
+        "applicationCategory": "DeveloperApplication",
+        "applicationSubCategory": "Developer Tools",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript and Web Workers",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "featureList": [
+          "Client-side JSON, JSONC, and YAML 1.2 parsing with line/column diagnostics",
+          "Semantic tree diffing with key-order and array-order toggles",
+          "Diff-aware TypeScript interface and type alias generation",
+          "Diff-aware Zod schema generation with strict mode and z.infer export",
+          "URL hash state sharing with deflate compression",
+          "Keyboard-first navigation and Command Palette",
+          "Offline PWA support with zero payload egress"
+        ],
+        "codeRepository": "https://github.com/fadhilahkholiq/typediff"
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <main>
+        <h1>TypeDiff — JSON/YAML Diff &amp; Type Generator</h1>
+        <p>
+          TypeDiff is a 100% client-side, privacy-first developer tool for
+          comparing JSON, JSONC, and YAML 1.2 payloads and generating
+          diff-aware TypeScript interfaces and Zod schemas. Enable JavaScript to
+          launch the workspace.
+        </p>
+      </main>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,15 @@
+export {
+  base64UrlToBytes,
+  bytesToBase64Url,
+  decodeShareHash,
+  encodeShareHash,
+  MAX_SHARE_HASH_LENGTH,
+  SHARE_HASH_PREFIX,
+  SHARE_VERSION,
+  type EncodeShareInput,
+  type ShareDecodeErrorCode,
+  type ShareDecodeResult,
+  type ShareEncodeErrorCode,
+  type ShareEncodeResult,
+  type SharePayloadV1,
+} from './urlCodec';
